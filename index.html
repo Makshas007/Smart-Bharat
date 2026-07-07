@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Bharat - AI-Powered Civic Companion. Access government services, report issues, and get personalized assistance through intelligent AI.">
+    <meta name="keywords" content="Smart Bharat, Government Services, AI, Civic Companion, India, Digital India">
+    <meta name="author" content="Team DEVENGERS">
+    <meta name="theme-color" content="#0a0e27">
+    
+    <title>Smart Bharat 🇮🇳 | AI-Powered Civic Companion</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇮🇳</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ==================== LOADING SCREEN ==================== -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <div class="ashoka-chakra">
+                <div class="chakra-ring"></div>
+                <div class="chakra-spokes">
+                    <span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <h2 class="loader-title">Smart Bharat</h2>
+            <p class="loader-subtitle">AI-Powered Civic Companion</p>
+            <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero-section" class="nav-logo">
+                <span class="logo-icon">🇮🇳</span>
+                <span class="logo-text">Smart<span class="logo-accent">Bharat</span></span>
+            </a>
+            
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#hero-section" class="nav-link active" data-i18n="home">Home</a></li>
+                <li><a href="#chat-section" class="nav-link" data-i18n="aiChat">AI Chat</a></li>
+                <li><a href="#services-section" class="nav-link" data-i18n="services">Services</a></li>
+                <li><a href="#report-section" class="nav-link" data-i18n="reportIssue">Report Issue</a></li>
+                <li><a href="#track-section" class="nav-link" data-i18n="trackComplaint">Track</a></li>
+                <li><a href="#schemes-section" class="nav-link" data-i18n="schemes">Schemes</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <select id="language-select" class="language-select" aria-label="Select Language">
+                    <option value="en">🇬🇧 English</option>
+                    <option value="hi">🇮🇳 हिन्दी</option>
+                    <option value="ta">🇮🇳 தமிழ்</option>
+                    <option value="te">🇮🇳 తెలుగు</option>
+                    <option value="bn">🇮🇳 বাংলা</option>
+                    <option value="mr">🇮🇳 मराठी</option>
+                </select>
+                
+                <button id="settings-btn" class="btn-icon" title="Settings" aria-label="Settings">
+                    ⚙️
+                </button>
+                
+                <button id="mobile-menu-btn" class="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero-section" class="hero-section">
+        <div class="hero-bg-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge animate-on-scroll">
+                    <span class="badge-dot"></span>
+                    <span data-i18n="heroBadge">Powered by Google Gemini AI</span>
+                </div>
+                
+                <h1 class="hero-title animate-on-scroll">
+                    <span data-i18n="heroTitle1">Your AI-Powered</span>
+                    <span class="gradient-text" data-i18n="heroTitle2">Civic Companion</span>
+                </h1>
+                
+                <p class="hero-description animate-on-scroll" data-i18n="heroDescription">
+                    Access government services, report public issues, and receive personalized assistance through an intelligent AI companion — all in your language.
+                </p>
+                
+                <div class="hero-cta animate-on-scroll">
+                    <a href="#chat-section" class="btn btn-primary btn-glow">
+                        <span>💬</span>
+                        <span data-i18n="startChat">Start Chatting</span>
+                    </a>
+                    <a href="#services-section" class="btn btn-outline">
+                        <span>🏛️</span>
+                        <span data-i18n="exploreServices">Explore Services</span>
+                    </a>
+                </div>
+                
+                <div class="hero-trust animate-on-scroll">
+                    <div class="trust-item">
+                        <span class="trust-icon">🔒</span>
+                        <span data-i18n="trustPrivacy">100% Private</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">⚡</span>
+                        <span data-i18n="trustFast">Instant Answers</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">🌐</span>
+                        <span data-i18n="trustMultilingual">6 Languages</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual animate-on-scroll">
+                <div class="hero-card-stack">
+                    <div class="floating-card card-1 glass-card">
+                        <span class="card-icon">🏛️</span>
+                        <span class="card-label">500+</span>
+                        <span class="card-desc" data-i18n="heroCard1">Services</span>
+                    </div>
+                    <div class="floating-card card-2 glass-card">
+                        <span class="card-icon">🤖</span>
+                        <span class="card-label">24/7</span>
+                        <span class="card-desc" data-i18n="heroCard2">AI Support</span>
+                    </div>
+                    <div class="floating-card card-3 glass-card">
+                        <span class="card-icon">🇮🇳</span>
+                        <span class="card-label">1.4B+</span>
+                        <span class="card-desc" data-i18n="heroCard3">Citizens</span>
+                    </div>
+                    <div class="hero-phone-mockup">
+                        <div class="phone-header">
+                            <span class="phone-status-dot green"></span>
+                            <span>Bharat AI</span>
+                        </div>
+                        <div class="phone-chat">
+                            <div class="phone-msg ai-msg">Namaste! 🙏 How can I help you today?</div>
+                            <div class="phone-msg user-msg">How to apply for Aadhaar card?</div>
+                            <div class="phone-msg ai-msg">Here are the steps to apply for Aadhaar... 📋</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="var(--bg-primary)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURES SECTION ==================== -->
+    <section id="features-section" class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge" data-i18n="featuresTag">Why Smart Bharat?</span>
+                <h2 class="section-title" data-i18n="featuresTitle">Everything You Need, One Platform</h2>
+                <p class="section-subtitle" data-i18n="featuresSubtitle">Simplifying government interactions with the power of AI</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card glass-card animate-on-scroll" style="--accent: #FF6B35">
+                    <div class="feature-icon">🤖</div>
+                    <h3 data-i18n="feature1Title">AI Chat Companion</h3>
+                    <p data-i18n="feature1Desc">Get instant answers to any government service query in your preferred language with our Gemini-powered AI.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll" style="--accent: #00B894">
+                    <div class="feature-icon">🏛️</div>
+                    <h3 data-i18n="feature2Title">Service Directory</h3>
+                    <p data-i18n="feature2Desc">Browse 500+ government services with detailed documentation requirements and step-by-step guidance.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll" style="--accent: #6C5CE7">
+                    <div class="feature-icon">📝</div>
+                    <h3 data-i18n="feature3Title">Issue Reporting</h3>
+                    <p data-i18n="feature3Desc">Report civic issues with location tagging, photo uploads, and get a trackable complaint ID instantly.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll" style="--accent: #FD79A8">
+                    <div class="feature-icon">📊</div>
+                    <h3 data-i18n="feature4Title">Complaint Tracking</h3>
+                    <p data-i18n="feature4Desc">Track your complaints in real-time with a visual progress stepper from submission to resolution.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll" style="--accent: #FDCB6E">
+                    <div class="feature-icon">🎯</div>
+                    <h3 data-i18n="feature5Title">Scheme Finder</h3>
+                    <p data-i18n="feature5Desc">Discover eligible government schemes based on your profile — age, income, occupation, and more.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll" style="--accent: #00CEC9">
+                    <div class="feature-icon">🌐</div>
+                    <h3 data-i18n="feature6Title">Multilingual</h3>
+                    <p data-i18n="feature6Desc">Full support for Hindi, English, Tamil, Telugu, Bengali, and Marathi — truly inclusive for all Indians.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== AI CHAT SECTION ==================== -->
+    <section id="chat-section" class="section chat-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge" data-i18n="chatTag">AI-Powered</span>
+                <h2 class="section-title" data-i18n="chatTitle">Chat with Bharat AI</h2>
+                <p class="section-subtitle" data-i18n="chatSubtitle">Your intelligent assistant for all government service queries</p>
+            </div>
+            
+            <div class="chat-container glass-card animate-on-scroll">
+                <div class="chat-header">
+                    <div class="chat-avatar">
+                        <span>🤖</span>
+                        <span class="status-dot online"></span>
+                    </div>
+                    <div class="chat-header-info">
+                        <h3>Bharat AI</h3>
+                        <span class="chat-status" data-i18n="chatOnline">Online • Ready to help</span>
+                    </div>
+                    <div class="chat-header-actions">
+                        <button id="clear-chat-btn" class="btn-icon-sm" title="Clear Chat" aria-label="Clear chat history">🗑️</button>
+                    </div>
+                </div>
+                
+                <div id="chat-messages" class="chat-messages">
+                    <!-- Messages will be rendered by JS -->
+                </div>
+                
+                <div id="quick-chips" class="quick-chips">
+                    <button class="chip" data-prompt="What documents do I need for a new Aadhaar card?">
+                        📋 <span data-i18n="chip1">Aadhaar Help</span>
+                    </button>
+                    <button class="chip" data-prompt="What are the latest government schemes for farmers?">
+                        🌾 <span data-i18n="chip2">Farmer Schemes</span>
+                    </button>
+                    <button class="chip" data-prompt="How do I file an RTI application online?">
+                        ⚖️ <span data-i18n="chip3">File RTI</span>
+                    </button>
+                    <button class="chip" data-prompt="What health insurance schemes am I eligible for?">
+                        🏥 <span data-i18n="chip4">Health Insurance</span>
+                    </button>
+                    <button class="chip" data-prompt="How to report a civic issue like a pothole or broken streetlight?">
+                        🚧 <span data-i18n="chip5">Report Issue</span>
+                    </button>
+                    <button class="chip" data-prompt="Tell me about PM Awas Yojana housing scheme eligibility">
+                        🏠 <span data-i18n="chip6">Housing Scheme</span>
+                    </button>
+                </div>
+                
+                <div class="chat-input-area">
+                    <textarea 
+                        id="chat-input" 
+                        class="chat-input" 
+                        placeholder="Ask about any government service, scheme, or civic issue..."
+                        data-i18n-placeholder="chatPlaceholder"
+                        rows="1"
+                        aria-label="Type your message"
+                    ></textarea>
+                    <button id="chat-send-btn" class="btn-send" title="Send Message" aria-label="Send message">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section id="services-section" class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge" data-i18n="servicesTag">Directory</span>
+                <h2 class="section-title" data-i18n="servicesTitle">Government Services</h2>
+                <p class="section-subtitle" data-i18n="servicesSubtitle">Browse and discover the services you need</p>
+            </div>
+            
+            <div class="services-controls animate-on-scroll">
+                <div class="search-wrapper">
+                    <span class="search-icon">🔍</span>
+                    <input 
+                        type="text" 
+                        id="services-search" 
+                        class="search-input"
+                        placeholder="Search government services..."
+                        data-i18n-placeholder="searchServices"
+                        aria-label="Search services"
+                    >
+                </div>
+                
+                <div id="category-filters" class="category-filters">
+                    <!-- Category chips rendered by JS -->
+                </div>
+            </div>
+            
+            <div id="services-grid" class="services-grid">
+                <!-- Service cards rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== REPORT ISSUE SECTION ==================== -->
+    <section id="report-section" class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge" data-i18n="reportTag">Report</span>
+                <h2 class="section-title" data-i18n="reportTitle">Report a Civic Issue</h2>
+                <p class="section-subtitle" data-i18n="reportSubtitle">Help improve your community by reporting public issues</p>
+            </div>
+            
+            <div class="report-layout animate-on-scroll">
+                <div class="report-form-card glass-card">
+                    <form id="report-form">
+                        <div class="form-group">
+                            <label for="report-name" data-i18n="formName">Full Name</label>
+                            <input type="text" id="report-name" required placeholder="Enter your full name" data-i18n-placeholder="formNamePlaceholder">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="report-phone" data-i18n="formPhone">Phone Number</label>
+                                <input type="tel" id="report-phone" required placeholder="+91 XXXXX XXXXX" pattern="[0-9]{10}">
+                            </div>
+                            <div class="form-group">
+                                <label for="report-category" data-i18n="formCategory">Issue Category</label>
+                                <select id="report-category" required>
+                                    <option value="" data-i18n="formCategoryPlaceholder">Select Category</option>
+                                    <option value="roads" data-i18n="catRoads">Roads & Potholes</option>
+                                    <option value="water" data-i18n="catWater">Water Supply</option>
+                                    <option value="electricity" data-i18n="catElectricity">Electricity</option>
+                                    <option value="sanitation" data-i18n="catSanitation">Sanitation & Waste</option>
+                                    <option value="streetlights" data-i18n="catStreetlights">Street Lights</option>
+                                    <option value="drainage" data-i18n="catDrainage">Drainage</option>
+                                    <option value="public-safety" data-i18n="catSafety">Public Safety</option>
+                                    <option value="noise" data-i18n="catNoise">Noise Pollution</option>
+                                    <option value="encroachment" data-i18n="catEncroachment">Encroachment</option>
+                                    <option value="other" data-i18n="catOther">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="report-location" data-i18n="formLocation">Location</label>
+                            <div class="location-input-wrapper">
+                                <input type="text" id="report-location" required placeholder="Enter location or use GPS" data-i18n-placeholder="formLocationPlaceholder">
+                                <button type="button" id="locate-btn" class="btn-locate" title="Use GPS Location" aria-label="Get current location">
+                                    📍
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="report-description" data-i18n="formDescription">Description</label>
+                            <textarea id="report-description" required rows="4" placeholder="Describe the issue in detail..." data-i18n-placeholder="formDescPlaceholder"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-i18n="formAttach">Attach Photo (Optional)</label>
+                            <div class="file-upload-area" id="file-upload-area">
+                                <input type="file" id="report-file" accept="image/*" hidden>
+                                <div class="upload-content">
+                                    <span class="upload-icon">📷</span>
+                                    <p data-i18n="formUploadText">Click or drag & drop an image</p>
+                                    <span class="upload-hint" data-i18n="formUploadHint">Max 5MB • JPG, PNG</span>
+                                </div>
+                                <div class="upload-preview" id="upload-preview" hidden>
+                                    <img id="preview-image" alt="Preview">
+                                    <button type="button" id="remove-image" class="btn-remove-image">✕</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>📤</span>
+                            <span data-i18n="submitReport">Submit Report</span>
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="report-info-card glass-card">
+                    <h3 data-i18n="reportInfoTitle">Quick Stats</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number" id="stat-total">0</span>
+                            <span class="stat-label" data-i18n="statTotal">Issues Reported</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="stat-resolved">0</span>
+                            <span class="stat-label" data-i18n="statResolved">Resolved</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="stat-pending">0</span>
+                            <span class="stat-label" data-i18n="statPending">In Progress</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="stat-avg-time">~48h</span>
+                            <span class="stat-label" data-i18n="statAvgTime">Avg. Response</span>
+                        </div>
+                    </div>
+                    
+                    <div class="report-categories-info">
+                        <h4 data-i18n="commonIssues">Common Issues</h4>
+                        <div class="category-bar">
+                            <span class="cat-label">🛣️ Roads</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 72%"></div></div>
+                            <span class="cat-pct">72%</span>
+                        </div>
+                        <div class="category-bar">
+                            <span class="cat-label">💧 Water</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 58%"></div></div>
+                            <span class="cat-pct">58%</span>
+                        </div>
+                        <div class="category-bar">
+                            <span class="cat-label">⚡ Power</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 45%"></div></div>
+                            <span class="cat-pct">45%</span>
+                        </div>
+                        <div class="category-bar">
+                            <span class="cat-label">🚿 Sanitation</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 38%"></div></div>
+                            <span class="cat-pct">38%</span>
+                        </div>
+                        <div class="category-bar">
+                            <span class="cat-label">💡 Lights</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 25%"></div></div>
+                            <span class="cat-pct">25%</span>
+                        </div>
+                    </div>
+                    
+                    <div class="satisfaction-rating">
+                        <h4 data-i18n="satisfaction">Citizen Satisfaction</h4>
+                        <div class="rating-display">
+                            <span class="rating-stars">⭐⭐⭐⭐</span>
+                            <span class="rating-value">4.2 / 5.0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TRACK COMPLAINTS SECTION ==================== -->
+    <section id="track-section" class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge" data-i18n="trackTag">Track</span>
+                <h2 class="section-title" data-i18n="trackTitle">Track Your Complaint</h2>
+                <p class="section-subtitle" data-i18n="trackSubtitle">Enter your complaint ID to check the current status</p>
+            </div>
+            
+            <div class="track-search-area animate-on-scroll">
+                <div class="track-input-wrapper glass-card">
+                    <input 
+                        type="text" 
+                        id="track-input" 
+                        class="track-input"
+                        placeholder="Enter Complaint ID (e.g., SB-2026-ABCDE)"
+                        data-i18n-placeholder="trackPlaceholder"
+                        aria-label="Complaint ID"
+                    >
+                    <button id="track-btn" class="btn btn-primary">
+                        <span>🔍</span>
+                        <span data-i18n="trackBtn">Track</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div id="track-result" class="track-result">
+                <!-- Complaint status rendered by JS -->
+            </div>
+            
+            <div class="recent-complaints-section animate-on-scroll">
+                <h3 data-i18n="recentComplaints">Your Recent Complaints</h3>
+                <div id="recent-complaints" class="recent-complaints-grid">
+                    <!-- Recent complaints rendered by JS -->
+                    <div class="empty-state" id="no-complaints">
+                        <span class="empty-icon">📋</span>
+                        <p data-i18n="noComplaints">No complaints filed yet. Use the Report Issue section to get started.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SCHEMES SECTION ==================== -->
+    <section id="schemes-section" class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-badge" data-i18n="schemesTag">Discover</span>
+                <h2 class="section-title" data-i18n="schemesTitle">Find Eligible Schemes</h2>
+                <p class="section-subtitle" data-i18n="schemesSubtitle">Get personalized government scheme recommendations</p>
+            </div>
+            
+            <div class="schemes-layout animate-on-scroll">
+                <div class="schemes-form-card glass-card">
+                    <h3 data-i18n="yourProfile">Your Profile</h3>
+                    <form id="schemes-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="scheme-age" data-i18n="formAge">Age</label>
+                                <input type="number" id="scheme-age" min="1" max="120" placeholder="e.g., 25">
+                            </div>
+                            <div class="form-group">
+                                <label for="scheme-gender" data-i18n="formGender">Gender</label>
+                                <select id="scheme-gender">
+                                    <option value="">Select</option>
+                                    <option value="male" data-i18n="genderMale">Male</option>
+                                    <option value="female" data-i18n="genderFemale">Female</option>
+                                    <option value="other" data-i18n="genderOther">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="scheme-income" data-i18n="formIncome">Annual Income (₹)</label>
+                                <select id="scheme-income">
+                                    <option value="">Select Range</option>
+                                    <option value="below-1l">Below ₹1,00,000</option>
+                                    <option value="1l-2.5l">₹1,00,000 - ₹2,50,000</option>
+                                    <option value="2.5l-5l">₹2,50,000 - ₹5,00,000</option>
+                                    <option value="5l-10l">₹5,00,000 - ₹10,00,000</option>
+                                    <option value="above-10l">Above ₹10,00,000</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="scheme-occupation" data-i18n="formOccupation">Occupation</label>
+                                <select id="scheme-occupation">
+                                    <option value="">Select</option>
+                                    <option value="farmer" data-i18n="occFarmer">Farmer</option>
+                                    <option value="student" data-i18n="occStudent">Student</option>
+                                    <option value="salaried" data-i18n="occSalaried">Salaried</option>
+                                    <option value="business" data-i18n="occBusiness">Self-Employed / Business</option>
+                                    <option value="unemployed" data-i18n="occUnemployed">Unemployed</option>
+                                    <option value="homemaker" data-i18n="occHomemaker">Homemaker</option>
+                                    <option value="retired" data-i18n="occRetired">Retired</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="scheme-category" data-i18n="formSocialCategory">Social Category</label>
+                                <select id="scheme-category">
+                                    <option value="">Select</option>
+                                    <option value="general">General</option>
+                                    <option value="obc">OBC</option>
+                                    <option value="sc">SC</option>
+                                    <option value="st">ST</option>
+                                    <option value="ews">EWS</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="scheme-state" data-i18n="formState">State</label>
+                                <select id="scheme-state">
+                                    <option value="">Select State</option>
+                                    <option value="AP">Andhra Pradesh</option>
+                                    <option value="AR">Arunachal Pradesh</option>
+                                    <option value="AS">Assam</option>
+                                    <option value="BR">Bihar</option>
+                                    <option value="CG">Chhattisgarh</option>
+                                    <option value="GA">Goa</option>
+                                    <option value="GJ">Gujarat</option>
+                                    <option value="HR">Haryana</option>
+                                    <option value="HP">Himachal Pradesh</option>
+                                    <option value="JH">Jharkhand</option>
+                                    <option value="KA">Karnataka</option>
+                                    <option value="KL">Kerala</option>
+                                    <option value="MP">Madhya Pradesh</option>
+                                    <option value="MH">Maharashtra</option>
+                                    <option value="MN">Manipur</option>
+                                    <option value="ML">Meghalaya</option>
+                                    <option value="MZ">Mizoram</option>
+                                    <option value="NL">Nagaland</option>
+                                    <option value="OD">Odisha</option>
+                                    <option value="PB">Punjab</option>
+                                    <option value="RJ">Rajasthan</option>
+                                    <option value="SK">Sikkim</option>
+                                    <option value="TN">Tamil Nadu</option>
+                                    <option value="TS">Telangana</option>
+                                    <option value="TR">Tripura</option>
+                                    <option value="UP">Uttar Pradesh</option>
+                                    <option value="UK">Uttarakhand</option>
+                                    <option value="WB">West Bengal</option>
+                                    <option value="DL">Delhi</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>🎯</span>
+                            <span data-i18n="findSchemes">Find Eligible Schemes</span>
+                        </button>
+                    </form>
+                </div>
+                
+                <div id="schemes-results" class="schemes-results">
+                    <div class="empty-state">
+                        <span class="empty-icon">🎯</span>
+                        <p data-i18n="schemesEmpty">Fill in your profile to discover government schemes you're eligible for.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🇮🇳</span>
+                        <span class="logo-text">Smart<span class="logo-accent">Bharat</span></span>
+                    </div>
+                    <p data-i18n="footerAbout">Empowering 1.4 billion citizens with AI-powered access to government services, digital inclusion, and civic participation.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+                        <a href="#" class="social-link" aria-label="GitHub">⌨</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footerQuickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="#chat-section" data-i18n="aiChat">AI Chat</a></li>
+                        <li><a href="#services-section" data-i18n="services">Services</a></li>
+                        <li><a href="#report-section" data-i18n="reportIssue">Report Issue</a></li>
+                        <li><a href="#track-section" data-i18n="trackComplaint">Track Complaint</a></li>
+                        <li><a href="#schemes-section" data-i18n="schemes">Schemes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footerResources">Resources</h4>
+                    <ul>
+                        <li><a href="https://www.india.gov.in" target="_blank">India.gov.in</a></li>
+                        <li><a href="https://www.digitalindia.gov.in" target="_blank">Digital India</a></li>
+                        <li><a href="https://www.myscheme.gov.in" target="_blank">MyScheme</a></li>
+                        <li><a href="https://pgportal.gov.in" target="_blank">PG Portal</a></li>
+                        <li><a href="https://rtionline.gov.in" target="_blank">RTI Online</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footerContact">Contact</h4>
+                    <ul>
+                        <li>📧 support@smartbharat.in</li>
+                        <li>📞 1800-XXX-XXXX (Toll Free)</li>
+                        <li>🏢 New Delhi, India</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Made with ❤️ for India | DEVENGERS PromptWars 2026</p>
+                <p class="footer-disclaimer" data-i18n="footerDisclaimer">This is a prototype. Not affiliated with the Government of India.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== API KEY MODAL ==================== -->
+    <div id="api-key-modal" class="modal" hidden>
+        <div class="modal-overlay"></div>
+        <div class="modal-content glass-card">
+            <div class="modal-header">
+                <h3>⚙️ Settings</h3>
+                <button class="modal-close" id="modal-close" aria-label="Close settings">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="api-key-input">Gemini API Key</label>
+                    <input type="password" id="api-key-input" placeholder="Enter your Gemini API key">
+                    <p class="form-hint">Get your free API key from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a></p>
+                </div>
+                <div class="api-key-status" id="api-key-status"></div>
+                <button id="api-key-save" class="btn btn-primary btn-full">
+                    <span>💾</span>
+                    <span>Save API Key</span>
+                </button>
+                <div class="modal-note">
+                    <p>💡 <strong>Note:</strong> Your API key is stored locally in your browser and never sent to any server other than Google's API.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SERVICE DETAIL MODAL ==================== -->
+    <div id="service-modal" class="modal" hidden>
+        <div class="modal-overlay"></div>
+        <div class="modal-content glass-card modal-lg">
+            <div class="modal-header">
+                <h3 id="service-modal-title"></h3>
+                <button class="modal-close" id="service-modal-close" aria-label="Close service details">✕</button>
+            </div>
+            <div class="modal-body" id="service-modal-body">
+                <!-- Service details rendered by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST CONTAINER ==================== -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- ==================== BACK TO TOP ==================== -->
+    <button id="back-to-top" class="back-to-top" hidden aria-label="Back to top">
+        ↑
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+</body>
+</html>
